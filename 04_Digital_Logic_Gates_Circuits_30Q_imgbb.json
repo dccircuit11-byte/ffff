@@ -1,0 +1,302 @@
+[
+  {
+    "Question": "આપેલી ડિજિટલ સર્કિટમાં આઉટપુટ Y શું મળશે?",
+    "A": "A",
+    "B": "High-Z",
+    "C": "0",
+    "D": "1",
+    "Answer": "0",
+    "Image": "https://i.ibb.co/d44t3tMV/ea-big-cat4-02.png",
+    "Explaination": "AND ગેટમાં A=0 અને B=1 હોય તો Y = 0 · 1 = 0 મળે છે."
+  },
+  {
+    "Question": "આપેલા લોજિક ગેટમાં ઇનપુટ 1 અને 1 આપતા આઉટપુટ Y શું મળશે?",
+    "A": "1",
+    "B": "B",
+    "C": "A",
+    "D": "0",
+    "Answer": "0",
+    "Image": "https://i.ibb.co/Qv62gQ8w/ea-big-diag-058.png",
+    "Explaination": "NAND ગેટમાં A=1, B=1 હોય તો AND=1 થાય અને ઇન્વર્ટરને કારણે Y = 0 મળે છે."
+  },
+  {
+    "Question": "આપેલી આકૃતિમાં દર્શાવેલ ડિજિટલ લોજિક ગેટ / બ્લોક ઓળખો.",
+    "A": "ફુલ એડર",
+    "B": "મલ્ટીપ્લેક્સર",
+    "C": "એન્કોડર",
+    "D": "હાફ એડર (Half Adder)",
+    "Answer": "હાફ એડર (Half Adder)",
+    "Image": "https://i.ibb.co/zkhGjp7/ea-big-cat4-15.png",
+    "Explaination": "બે બિટ A, B નો સરવાળો (Sum) અને Carry આપતો બ્લોક હાફ એડર છે."
+  },
+  {
+    "Question": "આપેલી આકૃતિમાં દર્શાવેલ ડિજિટલ લોજિક ગેટ / બ્લોક ઓળખો.",
+    "A": "D ફ્લિપ-ફ્લોપ (Data / Delay FF)",
+    "B": "SR ફ્લિપ-ફ્લોપ",
+    "C": "T ફ્લિપ-ફ્લોપ",
+    "D": "DEMUX",
+    "Answer": "D ફ્લિપ-ફ્લોપ (Data / Delay FF)",
+    "Image": "https://i.ibb.co/zHhGx6RR/ea-big-cat4-12.png",
+    "Explaination": "એક જ D ઇનપુટ અને Clock (CLK) ધરાવતો 1-બિટ મેમરી બ્લોક D ફ્લિપ-ફ્લોપ છે."
+  },
+  {
+    "Question": "આપેલી આકૃતિમાં દર્શાવેલ લોજિક ગેટ ઓળખો.",
+    "A": "AND Gate (Y = A · B)",
+    "B": "XOR Gate",
+    "C": "OR Gate",
+    "D": "NAND Gate",
+    "Answer": "AND Gate (Y = A · B)",
+    "Image": "https://i.ibb.co/zhvScY46/ea-big-diag-051.png",
+    "Explaination": "સીધી પાછળની બાજુ અને D આકારની આગળની બાજુ એ AND ગેટ દર્શાવે છે (Y = A·B)."
+  },
+  {
+    "Question": "આપેલા લોજિક ગેટમાં ઇનપુટ 1 અને 1 આપતા આઉટપુટ Y શું મળશે?",
+    "A": "2",
+    "B": "Undefined",
+    "C": "1",
+    "D": "0",
+    "Answer": "0",
+    "Image": "https://i.ibb.co/6CBFSVb/ea-big-diag-060.png",
+    "Explaination": "XOR ગેટમાં બંને ઇનપુટ સમાન (1, 1) હોય ત્યારે આઉટપુટ Y = 0 મળે છે."
+  },
+  {
+    "Question": "આપેલી આકૃતિમાં દર્શાવેલ લોજિક ગેટ ઓળખો.",
+    "A": "NAND Gate",
+    "B": "Buffer",
+    "C": "AND Gate",
+    "D": "NOT Gate / Inverter (Y = A̅)",
+    "Answer": "NOT Gate / Inverter (Y = A̅)",
+    "Image": "https://i.ibb.co/SDjVgCmQ/ea-big-diag-053.png",
+    "Explaination": "ત્રિકોણ આગળ નાનું વર્તુળ (bubble) હોય તો તે ઇન્વર્ટર એટલે કે NOT ગેટ દર્શાવે છે."
+  },
+  {
+    "Question": "આપેલી આકૃતિમાં દર્શાવેલ ડિજિટલ લોજિક ગેટ / બ્લોક ઓળખો.",
+    "A": "2:1 મલ્ટીપ્લેક્સર (MUX)",
+    "B": "1:2 DEMUX",
+    "C": "Decoder",
+    "D": "Encoder",
+    "Answer": "2:1 મલ્ટીપ્લેક્સર (MUX)",
+    "Image": "https://i.ibb.co/tMfkFG3x/ea-big-cat4-17.png",
+    "Explaination": "Select લાઇન (S) દ્વારા બેમાંથી એક ઇનપુટને આઉટપુટ પર પસંદ કરતો બ્લોક MUX છે."
+  },
+  {
+    "Question": "આપેલી ડિજિટલ સર્કિટમાં આઉટપુટ Y શું મળશે?",
+    "A": "A·B",
+    "B": "1",
+    "C": "0",
+    "D": "2",
+    "Answer": "1",
+    "Image": "https://i.ibb.co/QFFvgspm/ea-big-cat4-04.png",
+    "Explaination": "OR ગેટમાં કોઈપણ એક ઇનપુટ 1 હોય તો Y = 0 + 1 = 1 મળે છે."
+  },
+  {
+    "Question": "આપેલી આકૃતિમાં દર્શાવેલ ડિજિટલ લોજિક ગેટ / બ્લોક ઓળખો.",
+    "A": "AND ગેટ",
+    "B": "OR ગેટ",
+    "C": "બફર (Buffer Gate, Y = A)",
+    "D": "NOT ગેટ",
+    "Answer": "બફર (Buffer Gate, Y = A)",
+    "Image": "https://i.ibb.co/xKF7k2V3/ea-big-cat4-01.png",
+    "Explaination": "બબલ વિનાનો ત્રિકોણ એ સિગ્નલ સ્ટ્રેન્થ વધારતો Buffer ગેટ છે."
+  },
+  {
+    "Question": "આપેલી ડિજિટલ સર્કિટમાં આઉટપુટ Y શું મળશે?",
+    "A": "0",
+    "B": "1",
+    "C": "2",
+    "D": "Undefined",
+    "Answer": "0",
+    "Image": "https://i.ibb.co/5gDRrm1M/ea-big-cat4-08.png",
+    "Explaination": "NOR ગેટમાં (1+0)̅ = 1̅ = 0 મળે છે."
+  },
+  {
+    "Question": "આપેલી આકૃતિમાં દર્શાવેલ લોજિક ગેટ ઓળખો.",
+    "A": "XNOR Gate",
+    "B": "NOR Gate",
+    "C": "AND Gate",
+    "D": "NAND Gate (Y = (A·B)̅)",
+    "Answer": "NAND Gate (Y = (A·B)̅)",
+    "Image": "https://i.ibb.co/qMhxjWc6/ea-big-diag-054.png",
+    "Explaination": "AND ગેટના આઉટપુટ પર બબલ (inversion) હોય તો તે યુનિવર્સલ NAND ગેટ દર્શાવે છે."
+  },
+  {
+    "Question": "આપેલી ડિજિટલ સર્કિટમાં આઉટપુટ Y શું મળશે?",
+    "A": "B",
+    "B": "0",
+    "C": "1",
+    "D": "A",
+    "Answer": "0",
+    "Image": "https://i.ibb.co/C30BgKPh/ea-big-cat4-09.png",
+    "Explaination": "AND(1,1)=1 અને પછી NOT → Y = 0 (NAND સમતુલ્ય)."
+  },
+  {
+    "Question": "આપેલી આકૃતિમાં દર્શાવેલ લોજિક ગેટ ઓળખો.",
+    "A": "XOR Gate",
+    "B": "NAND Gate",
+    "C": "XNOR Gate (Y = (A ⊕ B)̅)",
+    "D": "NOR Gate",
+    "Answer": "XNOR Gate (Y = (A ⊕ B)̅)",
+    "Image": "https://i.ibb.co/gb1Q9RXc/ea-big-diag-057.png",
+    "Explaination": "XOR ગેટ આગળ બબલ (bubble) હોય તો તે Exclusive-NOR (XNOR) ગેટ દર્શાવે છે."
+  },
+  {
+    "Question": "આપેલી આકૃતિમાં દર્શાવેલ લોજિક ગેટ ઓળખો.",
+    "A": "XNOR Gate",
+    "B": "NOR Gate",
+    "C": "XOR Gate (Y = A ⊕ B)",
+    "D": "OR Gate",
+    "Answer": "XOR Gate (Y = A ⊕ B)",
+    "Image": "https://i.ibb.co/d0N1zfx1/ea-big-diag-056.png",
+    "Explaination": "OR ગેટની પાછળ વધારાની બીજી વક્ર લીટી હોય તો તે Exclusive-OR (XOR) ગેટ છે."
+  },
+  {
+    "Question": "આપેલી ડિજિટલ સર્કિટમાં આઉટપુટ Y શું મળશે?",
+    "A": "2",
+    "B": "Undefined",
+    "C": "0",
+    "D": "1",
+    "Answer": "0",
+    "Image": "https://i.ibb.co/NDpFNSL/ea-big-cat4-19.png",
+    "Explaination": "3-ઇનપુટ AND ગેટમાં કોઈપણ 1 ઇનપુટ 0 હોય તો આઉટપુટ Y = 0 થાય."
+  },
+  {
+    "Question": "આપેલી આકૃતિમાં દર્શાવેલ ડિજિટલ લોજિક ગેટ / બ્લોક ઓળખો.",
+    "A": "JK ફ્લિપ-ફ્લોપ",
+    "B": "D ફ્લિપ-ફ્લોપ",
+    "C": "MUX",
+    "D": "SR ફ્લિપ-ફ્લોપ (SR Flip-Flop)",
+    "Answer": "SR ફ્લિપ-ફ્લોપ (SR Flip-Flop)",
+    "Image": "https://i.ibb.co/SXMLJmkK/ea-big-cat4-11.png",
+    "Explaination": "S (Set) અને R (Reset) ઇનપુટ તથા Q, Q̅ આઉટપુટ ધરાવતો બ્લોક SR ફ્લિપ-ફ્લોપ છે."
+  },
+  {
+    "Question": "આપેલી ડિજિટલ સર્કિટમાં આઉટપુટ Y શું મળશે?",
+    "A": "1",
+    "B": "0",
+    "C": "2",
+    "D": "Undefined",
+    "Answer": "1",
+    "Image": "https://i.ibb.co/HTcSdQsQ/ea-big-cat4-20.png",
+    "Explaination": "3-ઇનપુટ OR ગેટમાં કોઈપણ 1 ઇનપુટ 1 હોય તો આઉટપુટ Y = 1 થાય."
+  },
+  {
+    "Question": "આપેલી આકૃતિમાં દર્શાવેલ લોજિક ગેટ ઓળખો.",
+    "A": "XOR Gate",
+    "B": "NOR Gate (Y = (A+B)̅)",
+    "C": "OR Gate",
+    "D": "NAND Gate",
+    "Answer": "NOR Gate (Y = (A+B)̅)",
+    "Image": "https://i.ibb.co/C3830M0F/ea-big-diag-055.png",
+    "Explaination": "OR ગેટના આઉટપુટ પર બબલ હોય તો તે યુનિવર્સલ NOR ગેટ દર્શાવે છે."
+  },
+  {
+    "Question": "આપેલી ડિજિટલ સર્કિટમાં આઉટપુટ Y શું મળશે?",
+    "A": "Undefined",
+    "B": "1",
+    "C": "0",
+    "D": "A+B",
+    "Answer": "1",
+    "Image": "https://i.ibb.co/xt2CPbjX/ea-big-cat4-03.png",
+    "Explaination": "AND ગેટમાં બંને ઇનપુટ 1 હોય ત્યારે જ આઉટપુટ Y = 1 મળે છે."
+  },
+  {
+    "Question": "આપેલી આકૃતિમાં દર્શાવેલ ડિજિટલ લોજિક ગેટ / બ્લોક ઓળખો.",
+    "A": "ફુલ એડર (Full Adder)",
+    "B": "હાફ એડર",
+    "C": "કાઉન્ટર",
+    "D": "રજિસ્ટર",
+    "Answer": "ફુલ એડર (Full Adder)",
+    "Image": "https://i.ibb.co/SwFq4p7J/ea-big-cat4-16.png",
+    "Explaination": "A, B અને Carry-In (Cin) એમ 3 ઇનપુટ સરવાળો કરતો બ્લોક ફુલ એડર છે."
+  },
+  {
+    "Question": "આપેલી ડિજિટલ સર્કિટમાં આઉટપુટ Y શું મળશે?",
+    "A": "Undefined",
+    "B": "1",
+    "C": "0",
+    "D": "A+B",
+    "Answer": "1",
+    "Image": "https://i.ibb.co/4wfq1XFb/ea-big-cat4-10.png",
+    "Explaination": "OR(0,0)=0 અને પછી NOT → Y = 1 (NOR સમતુલ્ય)."
+  },
+  {
+    "Question": "આપેલી આકૃતિમાં દર્શાવેલ ડિજિટલ લોજિક ગેટ / બ્લોક ઓળખો.",
+    "A": "Comparator",
+    "B": "1:2 ડીમલ્ટીપ્લેક્સર (DEMUX)",
+    "C": "2:1 MUX",
+    "D": "Half Adder",
+    "Answer": "1:2 ડીમલ્ટીપ્લેક્સર (DEMUX)",
+    "Image": "https://i.ibb.co/yFX8Wdcq/ea-big-cat4-18.png",
+    "Explaination": "એક ઇનપુટને Select લાઇન મુજબ બેમાંથી એક આઉટપુટ પર મોકલતો બ્લોક DEMUX છે."
+  },
+  {
+    "Question": "આપેલા લોજિક ગેટમાં ઇનપુટ 0 અને 0 આપતા આઉટપુટ Y શું મળશે?",
+    "A": "A+B",
+    "B": "0",
+    "C": "High-Z",
+    "D": "1",
+    "Answer": "1",
+    "Image": "https://i.ibb.co/b5HdGN3m/ea-big-diag-059.png",
+    "Explaination": "NOR ગેટમાં માત્ર જ્યારે બંને ઇનપુટ 0 હોય ત્યારે જ OR=0 અને ઇન્વર્ટરને કારણે Y = 1 મળે છે."
+  },
+  {
+    "Question": "આપેલી આકૃતિમાં દર્શાવેલ લોજિક ગેટ ઓળખો.",
+    "A": "NOR Gate",
+    "B": "AND Gate",
+    "C": "OR Gate (Y = A + B)",
+    "D": "XOR Gate",
+    "Answer": "OR Gate (Y = A + B)",
+    "Image": "https://i.ibb.co/c7M1xQt/ea-big-diag-052.png",
+    "Explaination": "વક્ર પાછળની બાજુ અને અણીદાર આગળની બાજુ એ OR ગેટ દર્શાવે છે (Y = A+B)."
+  },
+  {
+    "Question": "આપેલી ડિજિટલ સર્કિટમાં આઉટપુટ Y શું મળશે?",
+    "A": "0",
+    "B": "1",
+    "C": "High-Z",
+    "D": "Undefined",
+    "Answer": "0",
+    "Image": "https://i.ibb.co/JWNMXYVX/ea-big-cat4-05.png",
+    "Explaination": "OR ગેટમાં બંને ઇનપુટ 0 હોય ત્યારે જ Y = 0 મળે છે."
+  },
+  {
+    "Question": "આપેલી ડિજિટલ સર્કિટમાં આઉટપુટ Y શું મળશે?",
+    "A": "A",
+    "B": "Undefined",
+    "C": "1",
+    "D": "0",
+    "Answer": "1",
+    "Image": "https://i.ibb.co/GffWfnhJ/ea-big-cat4-07.png",
+    "Explaination": "NAND ગેટમાં (0·1)̅ = 0̅ = 1 મળે છે."
+  },
+  {
+    "Question": "આપેલી ડિજિટલ સર્કિટમાં આઉટપુટ Y શું મળશે?",
+    "A": "0",
+    "B": "1",
+    "C": "2",
+    "D": "A",
+    "Answer": "0",
+    "Image": "https://i.ibb.co/tN5kdf0/ea-big-cat4-06.png",
+    "Explaination": "NOT (Inverter) ગેટ ઇનપુટ 1 ને ઊલટો કરીને Y = 0 આપે છે."
+  },
+  {
+    "Question": "આપેલી આકૃતિમાં દર્શાવેલ ડિજિટલ લોજિક ગેટ / બ્લોક ઓળખો.",
+    "A": "Half Adder",
+    "B": "JK ફ્લિપ-ફ્લોપ (Toggle on 1,1)",
+    "C": "SR ફ્લિપ-ફ્લોપ",
+    "D": "D ફ્લિપ-ફ્લોપ",
+    "Answer": "JK ફ્લિપ-ફ્લોપ (Toggle on 1,1)",
+    "Image": "https://i.ibb.co/9Sq5WzL/ea-big-cat4-13.png",
+    "Explaination": "J, K અને CLK ઇનપુટ ધરાવતો બ્લોક JK ફ્લિપ-ફ્લોપ છે (J=K=1 પર ટોગલ થાય છે)."
+  },
+  {
+    "Question": "આપેલી આકૃતિમાં દર્શાવેલ ડિજિટલ લોજિક ગેટ / બ્લોક ઓળખો.",
+    "A": "Decoder",
+    "B": "T ફ્લિપ-ફ્લોપ (Toggle Flip-Flop)",
+    "C": "D ફ્લિપ-ફ્લોપ",
+    "D": "SR ફ્લિપ-ફ્લોપ",
+    "Answer": "T ફ્લિપ-ફ્લોપ (Toggle Flip-Flop)",
+    "Image": "https://i.ibb.co/qLprx79B/ea-big-cat4-14.png",
+    "Explaination": "ફ્રિક્વન્સી ડિવાઇડર અને કાઉન્ટરમાં વપરાતો T ઇનપુટ બ્લોક T ફ્લિપ-ફ્લોપ છે."
+  }
+]
